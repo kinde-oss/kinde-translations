@@ -165,6 +165,9 @@
             "description_resent_code": {
               "type": "string"
             },
+            "description_resent_same_code": {
+              "type": "string"
+            },
             "code_input_label": {
               "type": "string"
             },
@@ -980,6 +983,9 @@
             "description_resent_code": {
               "type": "string"
             },
+            "description_resent_same_code": {
+              "type": "string"
+            },
             "description_warning_too_many_incorrect_attempts": {
               "type": "string"
             }
@@ -1044,6 +1050,9 @@
               "type": "string"
             },
             "description_resent_code": {
+              "type": "string"
+            },
+            "description_resent_same_code": {
               "type": "string"
             },
             "description_warning_too_many_incorrect_attempts": {
@@ -1229,6 +1238,9 @@
             "description_resent_code": {
               "type": "string"
             },
+            "description_resent_same_code": {
+              "type": "string"
+            },
             "code_input_label": {
               "type": "string"
             },
@@ -1296,6 +1308,9 @@
               "type": "string"
             },
             "description_resent_code": {
+              "type": "string"
+            },
+            "description_resent_same_code": {
               "type": "string"
             },
             "code_input_label": {
