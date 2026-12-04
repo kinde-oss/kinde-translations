@@ -2261,6 +2261,104 @@
             }
           }
         },
+        "billing_page": {
+          "type": "object",
+          "properties": {
+            "tab_invoices": {
+              "type": "string"
+            },
+            "tab_payment_methods": {
+              "type": "string"
+            },
+            "tab_billing_information": {
+              "type": "string"
+            },
+            "payment_method_heading": {
+              "type": "string"
+            },
+            "add_card_button": {
+              "type": "string"
+            },
+            "add_payment_method_button": {
+              "type": "string"
+            },
+            "no_payment_method_text": {
+              "type": "string"
+            },
+            "invoice_number_column": {
+              "type": "string"
+            },
+            "date_column": {
+              "type": "string"
+            },
+            "description_column": {
+              "type": "string"
+            },
+            "status_column": {
+              "type": "string"
+            },
+            "amount_column": {
+              "type": "string"
+            },
+            "status_upcoming": {
+              "type": "string"
+            },
+            "status_open": {
+              "type": "string"
+            },
+            "status_overdue": {
+              "type": "string"
+            },
+            "status_paid": {
+              "type": "string"
+            },
+            "status_void": {
+              "type": "string"
+            },
+            "status_uncollectible": {
+              "type": "string"
+            },
+            "search_placeholder": {
+              "type": "string"
+            },
+            "status_filter_all": {
+              "type": "string"
+            },
+            "date_filter_any": {
+              "type": "string"
+            },
+            "date_filter_last_30_days": {
+              "type": "string"
+            },
+            "date_filter_last_3_months": {
+              "type": "string"
+            },
+            "date_filter_last_12_months": {
+              "type": "string"
+            },
+            "date_filter_this_year": {
+              "type": "string"
+            },
+            "download_pdf": {
+              "type": "string"
+            },
+            "view_invoice": {
+              "type": "string"
+            },
+            "no_invoices_heading": {
+              "type": "string"
+            },
+            "no_invoices_text": {
+              "type": "string"
+            },
+            "refreshing_invoices_banner": {
+              "type": "string"
+            },
+            "invoice_fallback_description": {
+              "type": "string"
+            }
+          }
+        },
         "change_plan_confirm_page": {
           "type": "object",
           "properties": {
