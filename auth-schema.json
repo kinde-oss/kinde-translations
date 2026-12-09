@@ -2160,6 +2160,39 @@
             },
             "subscribe_button": {
               "type": "string"
+            },
+            "open_invoices_payment_required_message": {
+              "type": "string"
+            },
+            "confirm_open_invoice_payment_message": {
+              "type": "string"
+            },
+            "confirm_open_invoice_payment_amount_label": {
+              "type": "string"
+            },
+            "confirm_open_invoice_payment_button": {
+              "type": "string"
+            },
+            "due_today_label": {
+              "type": "string"
+            },
+            "due_today_multiple_invoices_label": {
+              "type": "string"
+            },
+            "ended_subscription_unpaid_label": {
+              "type": "string"
+            },
+            "saved_card_refused_payment_required_message": {
+              "type": "string"
+            },
+            "card_on_file_charged_message": {
+              "type": "string"
+            },
+            "card_on_file_charged_amount_label": {
+              "type": "string"
+            },
+            "continue_button": {
+              "type": "string"
             }
           },
           "required": [
