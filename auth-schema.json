@@ -2179,10 +2179,19 @@
             "due_today_multiple_invoices_label": {
               "type": "string"
             },
+            "pay_today_label": {
+              "type": "string"
+            },
+            "pay_today_multiple_invoices_label": {
+              "type": "string"
+            },
             "ended_subscription_unpaid_label": {
               "type": "string"
             },
             "saved_card_refused_payment_required_message": {
+              "type": "string"
+            },
+            "saved_card_partly_charged_payment_required_message": {
               "type": "string"
             },
             "card_on_file_charged_message": {
@@ -2388,6 +2397,41 @@
               "type": "string"
             },
             "invoice_fallback_description": {
+              "type": "string"
+            },
+            "no_matching_invoices_heading": {
+              "type": "string"
+            },
+            "no_matching_invoices_text": {
+              "type": "string"
+            },
+            "upcoming_invoice_usage_note": {
+              "type": "string"
+            },
+            "invoice_link_unavailable_message": {
+              "type": "string"
+            }
+          }
+        },
+        "portal_table_component": {
+          "type": "object",
+          "properties": {
+            "pagination_label": {
+              "type": "string"
+            },
+            "pagination_page_summary": {
+              "type": "string"
+            },
+            "pagination_previous": {
+              "type": "string"
+            },
+            "pagination_next": {
+              "type": "string"
+            },
+            "row_actions_button": {
+              "type": "string"
+            },
+            "actions_column": {
               "type": "string"
             }
           }
