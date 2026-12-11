@@ -2220,6 +2220,15 @@
             },
             "tax_id_type_required_message": {
               "type": "string"
+            },
+            "tax_id_legend": {
+              "type": "string"
+            },
+            "tax_id_helper_text": {
+              "type": "string"
+            },
+            "tax_id_number_required_message": {
+              "type": "string"
             }
           },
           "required": [
