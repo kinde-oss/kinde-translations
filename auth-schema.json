@@ -2202,6 +2202,24 @@
             },
             "continue_button": {
               "type": "string"
+            },
+            "business_name_input_label": {
+              "type": "string"
+            },
+            "tax_id_type_input_label": {
+              "type": "string"
+            },
+            "tax_id_type_empty_option": {
+              "type": "string"
+            },
+            "tax_id_number_input_label": {
+              "type": "string"
+            },
+            "business_name_required_message": {
+              "type": "string"
+            },
+            "tax_id_type_required_message": {
+              "type": "string"
             }
           },
           "required": [
