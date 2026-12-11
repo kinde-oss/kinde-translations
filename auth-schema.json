@@ -2217,6 +2217,33 @@
             },
             "continue_button": {
               "type": "string"
+            },
+            "business_name_input_label": {
+              "type": "string"
+            },
+            "tax_id_type_input_label": {
+              "type": "string"
+            },
+            "tax_id_type_empty_option": {
+              "type": "string"
+            },
+            "tax_id_number_input_label": {
+              "type": "string"
+            },
+            "business_name_required_message": {
+              "type": "string"
+            },
+            "tax_id_type_required_message": {
+              "type": "string"
+            },
+            "tax_id_legend": {
+              "type": "string"
+            },
+            "tax_id_helper_text": {
+              "type": "string"
+            },
+            "tax_id_number_required_message": {
+              "type": "string"
             }
           },
           "required": [
@@ -2279,6 +2306,12 @@
               "type": "string"
             },
             "remove_tax_id_button": {
+              "type": "string"
+            },
+            "tax_id_type_required_message": {
+              "type": "string"
+            },
+            "tax_id_number_required_message": {
               "type": "string"
             },
             "save_button": {
