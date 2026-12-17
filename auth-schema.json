@@ -2113,6 +2113,9 @@
             },
             "frequency_annual": {
               "type": "string"
+            },
+            "annual_pricing_toggle_label": {
+              "type": "string"
             }
           },
           "required": [
@@ -2503,6 +2506,253 @@
               "type": "string"
             },
             "change_plan_button": {
+              "type": "string"
+            }
+          }
+        },
+        "plan_details_page": {
+          "type": "object",
+          "properties": {
+            "subscription_heading": {
+              "type": "string"
+            },
+            "change_plan_button": {
+              "type": "string"
+            },
+            "no_subscription_text": {
+              "type": "string"
+            },
+            "choose_plan_button": {
+              "type": "string"
+            },
+            "plan_heading": {
+              "type": "string"
+            },
+            "since_caption": {
+              "type": "string"
+            },
+            "frequency_daily": {
+              "type": "string"
+            },
+            "frequency_weekly": {
+              "type": "string"
+            },
+            "frequency_monthly": {
+              "type": "string"
+            },
+            "frequency_yearly": {
+              "type": "string"
+            },
+            "next_invoice_heading": {
+              "type": "string"
+            },
+            "usage_may_change_caption": {
+              "type": "string"
+            },
+            "fixed_charges_heading": {
+              "type": "string"
+            },
+            "features_and_pricing_heading": {
+              "type": "string"
+            },
+            "limit_label": {
+              "type": "string"
+            }
+          }
+        },
+        "one_time_purchases_component": {
+          "type": "object",
+          "properties": {
+            "heading": {
+              "type": "string"
+            },
+            "more_options_heading": {
+              "type": "string"
+            },
+            "purchase_button": {
+              "type": "string"
+            },
+            "buy_more_button": {
+              "type": "string"
+            },
+            "purchased_badge": {
+              "type": "string"
+            },
+            "not_purchased_badge": {
+              "type": "string"
+            },
+            "paid_label": {
+              "type": "string"
+            },
+            "no_charge_text": {
+              "type": "string"
+            },
+            "expires_on_caption": {
+              "type": "string"
+            },
+            "never_expires_caption": {
+              "type": "string"
+            },
+            "units_fallback": {
+              "type": "string"
+            }
+          }
+        },
+        "plan_checkout_page": {
+          "type": "object",
+          "properties": {
+            "page_title": {
+              "type": "string"
+            },
+            "add_payment_method_heading": {
+              "type": "string"
+            },
+            "continue_with_payment_method_heading": {
+              "type": "string"
+            },
+            "card_disclaimer": {
+              "type": "string"
+            },
+            "back_to_plan_selection_button": {
+              "type": "string"
+            },
+            "pending_billing_sync_heading": {
+              "type": "string"
+            },
+            "pending_billing_sync_description": {
+              "type": "string"
+            },
+            "prices_not_synced_heading": {
+              "type": "string"
+            },
+            "prices_not_synced_description": {
+              "type": "string"
+            },
+            "plan_change_failed_heading": {
+              "type": "string"
+            },
+            "plan_change_failed_description": {
+              "type": "string"
+            },
+            "plan_change_blocked_heading": {
+              "type": "string"
+            },
+            "plan_change_blocked_description": {
+              "type": "string"
+            }
+          }
+        },
+        "plan_cancellation_page": {
+          "type": "object",
+          "properties": {
+            "section_heading": {
+              "type": "string"
+            },
+            "section_description": {
+              "type": "string"
+            },
+            "cancel_plan_button": {
+              "type": "string"
+            },
+            "request_to_cancel_button": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "description_scheduled": {
+              "type": "string"
+            },
+            "description_invoiced_prorated": {
+              "type": "string"
+            },
+            "description_invoiced": {
+              "type": "string"
+            },
+            "description_prorated": {
+              "type": "string"
+            },
+            "description_default": {
+              "type": "string"
+            },
+            "one_time_purchases_warning": {
+              "type": "string"
+            },
+            "irreversible_warning": {
+              "type": "string"
+            },
+            "cancel_button": {
+              "type": "string"
+            },
+            "scheduled_heading": {
+              "type": "string"
+            },
+            "scheduled_description": {
+              "type": "string"
+            },
+            "keep_plan_button": {
+              "type": "string"
+            },
+            "cancels_on_caption": {
+              "type": "string"
+            },
+            "no_further_invoices_caption": {
+              "type": "string"
+            },
+            "toast_scheduled": {
+              "type": "string"
+            },
+            "toast_cancelled": {
+              "type": "string"
+            },
+            "toast_already_cancelled": {
+              "type": "string"
+            },
+            "toast_cannot_cancel": {
+              "type": "string"
+            },
+            "toast_open_one_time_purchase": {
+              "type": "string"
+            },
+            "toast_one_time_invoice_open": {
+              "type": "string"
+            },
+            "toast_one_time_payment_completed": {
+              "type": "string"
+            },
+            "in_progress_description": {
+              "type": "string"
+            },
+            "scheduled_by_business_description": {
+              "type": "string"
+            }
+          }
+        },
+        "keep_plan_page": {
+          "type": "object",
+          "properties": {
+            "heading": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "description_scheduled": {
+              "type": "string"
+            },
+            "cancel_button": {
+              "type": "string"
+            },
+            "keep_plan_button": {
+              "type": "string"
+            },
+            "toast_kept": {
+              "type": "string"
+            },
+            "toast_already_cancelled": {
+              "type": "string"
+            },
+            "toast_cannot_keep": {
               "type": "string"
             }
           }
