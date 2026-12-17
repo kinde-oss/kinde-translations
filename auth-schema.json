@@ -2531,16 +2531,16 @@
             "since_caption": {
               "type": "string"
             },
-            "frequency_daily": {
+            "billing_frequency_day": {
               "type": "string"
             },
-            "frequency_weekly": {
+            "billing_frequency_week": {
               "type": "string"
             },
-            "frequency_monthly": {
+            "billing_frequency_month": {
               "type": "string"
             },
-            "frequency_yearly": {
+            "billing_frequency_year": {
               "type": "string"
             },
             "next_invoice_heading": {
