@@ -273,6 +273,9 @@
             "auth_form_error_no_auth_methods_enabled": {
               "type": "string"
             },
+            "bot_protection_error_failed": {
+              "type": "string"
+            },
             "continue_with_email_button": {
               "type": "string"
             },
@@ -479,6 +482,9 @@
               "type": "string"
             },
             "auth_form_error_no_auth_methods_enabled": {
+              "type": "string"
+            },
+            "bot_protection_error_failed": {
               "type": "string"
             },
             "auth_form_error_org_not_accepting_registrations": {
