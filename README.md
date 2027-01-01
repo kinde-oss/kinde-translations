@@ -104,7 +104,7 @@ Where you see ${some_text} this is variable text our system automatically genera
 | si                    | Sinhala                |
 | sk                    | Slovak                 | ✅
 | sl                    | Slovenian              |
-| sq                    | Albanian               |
+| sq                    | Albanian               | ✅     |
 | sr                    | Serbian                | ✅     |
 | sv                    | Swedish                | ✅     |
 | sw                    | Swahili                |
